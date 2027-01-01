@@ -1,0 +1,17 @@
+# 金鑰與個人設定
+.env
+.env.*
+!.env.example
+config.json
+mcp.json
+CLAUDE.local.md
+# 工作內容
+data/
+成果/
+記憶/
+skills/
+*.lnk
+*.tmp
+# 暫存
+__pycache__/
+.ruff_cache/

@@ -1,0 +1,30 @@
+{
+  "port": 8771,
+  "quota": {
+    "usd": 0,
+    "at": "2026-01-01T00:00:00",
+    "expires": "",
+    "unset": true
+  },
+  "task_cap_usd": 2,
+  "max_running": 3,
+  "autocompact_tokens": 300000,
+  "models": [
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Sonnet 5.6"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Opus 5.6"
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "name": "Haiku 5.5"
+    }
+  ],
+  "projects": [],
+  "skills": [],
+  "mcp_off": [],
+  "mcp_rules": {}
+}
